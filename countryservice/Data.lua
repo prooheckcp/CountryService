@@ -75,7 +75,7 @@ local countries: {[string]: Country} = {
 	['ER'] = { Emoji = "🇪🇷", Name = 'Eritrea', Decal = 'rbxassetid://6882819884' },
 	['EE'] = { Emoji = "🇪🇪", Name = 'Estonia', Decal = 'rbxassetid://6764361690' },
 	['ET'] = { Emoji = "🇪🇹", Name = 'Ethiopia', Decal = 'rbxassetid://6763735707' },
-	['FK'] = { Emoji = "🇫🇰", Name = 'Falkland Islands (Malvinas)', Decal = 'rbxassetid://6882819922' },
+	['FK'] = { Emoji = "🇫🇰", Name = 'Falkland Islands (Malvinas)', Decal = 'rbxassetid://115048260662444' },
 	['FO'] = { Emoji = "🇫🇴", Name = 'Faroe Islands', Decal = 'rbxassetid://6764366878' },
 	['FJ'] = { Emoji = "🇫🇯", Name = 'Fiji', Decal = 'rbxassetid://6882819887' },
 	['FI'] = { Emoji = "🇫🇮", Name = 'Finland', Decal = 'rbxassetid://6764375340' },
